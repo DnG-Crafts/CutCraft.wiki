@@ -39,8 +39,21 @@ On the toolbar, in **Object** and in the right-click menu:
 | **Intersect** | Keeps only the area where all the shapes overlap. |
 | **Exclude** | Every shape loses the areas where it overlaps the others, keeping its own colour. |
 | **Unite (keep parts)** | Cuts as one welded outline, but the parts stay separate underneath - ungroup to get them back. It's a live effect, so you can change your mind later. |
-| **Divide (slice)** | Splits the shapes into every separate region where they overlap. |
+| **Divide (slice)** | Splits the shapes into every separate area, however many of them overlap there. Each piece takes the colour of the topmost shape over it. |
 | **Fit into box** | Scales the rest of the selection, as one unit, to fit inside the largest selected shape. |
+
+These all work on the curves themselves, so the result is exact and stays smooth: welding two circles gives a handful of curves, not hundreds of tiny straight cuts.
+
+### Shape builder
+
+For picking exactly which areas to keep, use the **Shape builder** tool (`Shift+M`, in the tool strip next to Trim):
+
+1. Select the overlapping shapes.
+2. Pick the Shape builder. Every separate area of the selection is outlined with a dashed line, and the area under the pointer lights up.
+3. **Drag across the areas you want to merge** - they light up as you pass over them - and let go: they become one shape.
+4. **Alt-drag** (or **Alt-click**) to delete areas instead. A plain click on one area makes it a shape of its own.
+
+What's left of each original shape stays a shape of its own in its own colour, and everything that came out of it stays selected so you can keep building. `Ctrl+Z` undoes each step.
 
 ## Replicate (Edit ▸ Replicate)
 

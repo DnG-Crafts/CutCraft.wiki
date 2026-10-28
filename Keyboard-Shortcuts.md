@@ -19,6 +19,7 @@
 | `T` | Text |
 | `K` | Knife |
 | `M` | Measure |
+| `Shift+M` | Shape builder |
 | `Enter` / double-click | Finish a polyline or curve |
 | `Esc` | Cancel the shape being drawn, or deselect |
 

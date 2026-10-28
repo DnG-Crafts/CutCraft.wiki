@@ -27,6 +27,7 @@ The tools are on the left of the window. Hover one to see its name and shortcut 
 | **Measure** | `M` | Drag between two points to see the distance and angle. Nothing is added to the design. |
 | **Dimension** | | Drag between two points to add a labelled dimension line. Dimensions are never cut or printed. |
 | **Trim** | | Click a piece of outline to delete it back to the nearest lines that cross it. |
+| **Shape builder** | `Shift+M` | Select overlapping shapes, then drag across areas to merge them into one shape, or Alt-drag to delete them. See [Editing Shapes](Editing-Shapes#shape-builder). |
 
 ### Drawing tool settings
 
