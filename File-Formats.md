@@ -12,7 +12,8 @@
 |---|---|---|
 | SVG | `.svg`, `.svgz` | Paths, shapes, colours and text. |
 | DXF | `.dxf` | Lines, arcs, circles and polylines. |
-| PDF / Illustrator | `.pdf`, `.ai` | Vector artwork. Text in a PDF is left out (CutCraft tells you) - convert text to outlines before saving the PDF. |
+| PDF / Illustrator | `.pdf`, `.ai` | Vector artwork. Text in a PDF is left out (CutCraft tells you) - convert text to outlines before saving the PDF. Old `.ai` files (Illustrator 8 and earlier) are read like EPS. |
+| EPS / PostScript | `.eps`, `.epsf`, `.epsi`, `.ps` | Vector artwork from Illustrator, Inkscape, CorelDRAW and others, with its fill and line colours. Pictures inside the EPS come in as images (trace them for cut lines); text is left out. |
 | HP-GL | `.plt`, `.hpgl`, `.hgl` | Cut files from other programs; pen colours become line colours. |
 | Brother ScanNCut | `.fcm` | Cut lines come in as cut lines, drawn lines as lines that aren't cut. |
 | Pictures | `.png`, `.jpg`, `.jpeg`, `.gif`, `.bmp`, `.tif`, `.tiff`, `.webp` | Through the upload wizard - see [Images and tracing](Images-and-Tracing). |

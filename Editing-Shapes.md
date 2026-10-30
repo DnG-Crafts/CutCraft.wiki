@@ -59,6 +59,7 @@ What's left of each original shape stays a shape of its own in its own colour, a
 
 - Quick buttons, using the **Spacing** you set: duplicate left, right, above or below; a row or column of 3 or 4; 2, 4 or 6 copies rotated round the centre; a mirrored copy left, right or above/below; and **Fill page**.
 - **Advanced** - any number of **Copies** with an X and Y offset and a rotation for each step.
+- **Blend** - select exactly two shapes, set the number of **Steps** and click **Blend**: the steps in between are added as one group, between the two shapes. The outline morphs from one to the other (a circle into a star works), and the fill colour, line colour and line width change gradually. Good for graduated paper layers and shadow boxes. Ungroup to work on single steps.
 - **Fill sheet / batch** - nests as many copies as fit on the page (**Allow rotation** to fit more); **Calculate per sheet** tells you how many fit, and **Target quantity** works out how many sheets you need. **Fill sheet with copies** does it.
 
 ## Modify (Edit ▸ Modify)
