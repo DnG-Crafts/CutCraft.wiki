@@ -36,6 +36,18 @@ With a picture selected, the edit bar shows:
 - **Erase** / **Restore** - brush parts of the picture away, or back.
 - **Select & erase** - click an area of one colour to clear it (a white background, say), with a **Tolerance**; **Everywhere** clears that colour across the whole picture, not just the area you click.
 
+### Cutting a picture with a shape
+
+To keep a picture only inside a shape - a photo in a heart, say - or to cut a shape out of it:
+
+1. Draw the shape over the picture (any closed shape: a circle, a star, text converted to a path, a traced outline…).
+2. Select both: Shift-click them, or drag a box round them.
+3. In **Image ▸ Image ▸ Cut with a shape**, or on the right-click menu, choose:
+   - **Keep inside shape** - the picture outside the shape is removed, and the picture is trimmed to the shape.
+   - **Cut shape out** - the picture inside the shape is removed, leaving a see-through hole.
+
+Edges are smooth. Several shapes at once work too, and a shape with holes (a letter "O") keeps them. The shape stays, as a ready cut line round the picture for Print & Cut - tick **Remove the shape afterwards** if you don't want it. `Ctrl+Z` undoes it, and the **Restore** brush can still paint parts of the picture back.
+
 The **Image eraser** tool on the left rubs out parts of a picture, with the brush size in *Edit ▸ Drawing tools*.
 
 ## Trace (Image ▸ Trace)
