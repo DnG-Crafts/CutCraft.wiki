@@ -158,7 +158,7 @@ With **Cricut Maker 3 (cutcutgo firmware)** chosen in Page setup, the section be
 | **AutoBlade / Ratchet / Deep-cut blade** (the fine-point blade) | B | Z-9, 450 mm/min |
 | **Rotary blade** (fabric) | B | Z-10, 300 mm/min |
 | **Knife blade** | B | Z-9.5, 300 mm/min |
-| **Scoring wheel (01 single / 02 double)** | B | Z-9.5, 300 mm/min |
+| **Scoring wheel (01 / 02)** | B | Z-9.5, 300 mm/min |
 | **Perforation blade (11)**, **Wavy blade (31)**, **Fine debossing tip (21)**, **Engraving tip (41)** | B | Z-9, 300 mm/min (not yet tried on material) |
 
 Change these under **Machine settings**, or find them with **Find a tool height**: every tool sits a little differently each time it's fitted.
@@ -166,8 +166,8 @@ Change these under **Machine settings**, or find them with **Find a tool height*
 **Holder B's drive-housing tools** (the ones with a gear on top: everything in the table except the pen and the fine-point blade) are recognised by the machine:
 
 - **Load tool** lifts both holders and moves the carriage to the middle so you can reach holder B. Fit or change the tool.
-- **Detect tool** homes, scans the tool (30-40 seconds) and shows what it found, for example "Holder B: knife blade". It also sets **In holder B**, which is the tool **Find a tool height** saves to. The fine-point blade has no marks, so it shows as "no drive-housing tool": that's expected.
-- Every job using one of these tools scans it again at the start. If it isn't the tool the group asks for, the job stops before anything is lowered. The two scoring wheels look the same to the machine, so either one passes for both.
+- **Detect tool** homes, scans the tool (30-40 seconds) and sets **In holder B** to what it found, with a green "detected" beside it. **In holder B** is the tool **Find a tool height** saves to; if you change it by hand, the "detected" mark goes. Both buttons leave **Holder B** as the active tool (the position numbers then read 39 mm lower in X, because the machine reports where holder B's tip is). The fine-point blade has no marks, so a scan with it fitted says "no drive-housing tool found": that's expected.
+- Every job using one of these tools scans it again at the start. If it isn't the tool the group asks for, the job stops before anything is lowered. The single (01) and double (02) scoring wheels look the same to the machine, so CutCraft treats them as one tool, **Scoring wheel (01 / 02)**.
 - The **knife blade**'s tip trails its turning point by 3 mm, so CutCraft runs each cut 3 mm further along and lifts at corners. The machine turns the knife to face each new cut as it goes down.
 
 A job with a pen and a holder B tool changes between them by itself. A job with two different holder B tools pauses between them, with the carriage parked, and asks you to swap. Every Maker 3 job ends parked in the middle at the mat's top edge, ready to eject or change a tool. Depth and speed are set per tool, not per group.
