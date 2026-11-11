@@ -18,7 +18,7 @@
 | Brother ScanNCut | `.fcm` | Cut lines come in as cut lines, drawn lines as lines that aren't cut. |
 | Pictures | `.png`, `.jpg`, `.jpeg`, `.gif`, `.bmp`, `.tif`, `.tiff`, `.webp` | Through the upload wizard - see [Images and tracing](Images-and-Tracing). |
 
-Silhouette Studio `.studio3` files can't be read - export them as SVG or DXF from Silhouette Studio first.
+**Silhouette Studio** `.studio3` files (Studio 3 and later) open with their outlines and pictures, where they were on the mat - a Print & Cut design comes in with its picture and its cut line. Text, colours and cut settings aren't brought over yet: check the design, or export SVG/DXF from Silhouette Studio for those.
 
 ## Exporting
 

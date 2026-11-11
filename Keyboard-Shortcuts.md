@@ -31,6 +31,7 @@
 | `Ctrl+O` | Open |
 | `Ctrl+I` | Import / merge |
 | `Ctrl+S` | Save |
+| `Ctrl+P` | Print |
 | `Ctrl+Shift+S` | Save as |
 | `Ctrl+Q` | Quit |
 

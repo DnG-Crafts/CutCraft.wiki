@@ -24,6 +24,14 @@ The cutting widths listed for these are nominal - set your real media size in Pa
 
 Summa S Class and SummaCut D60, AmCoZa, Tenneth and Tenneth Craft.
 
+## GRBL machines (G-code)
+
+Hobby CNC drag knives, pen plotters and diode lasers with a GRBL controller (GRBL 1.1, grblHAL, FluidNC). Pick **GRBL machine (CNC / plotter / laser)** in Page setup and set the media size to your bed. They connect over a USB serial port - see [GRBL machines](Cutting-and-Make-It#grbl-machines).
+
+## Cricut Maker 3 (cutcutgo firmware)
+
+A Maker 3 running a port of the cutcutgo firmware, which speaks a version of GRBL. Pick **Cricut Maker 3 (cutcutgo firmware)** in Page setup. See [the Maker 3 steps](Cutting-and-Make-It#cricut-maker-3-cutcutgo). A Maker 3 on Cricut's own firmware won't work.
+
 ## Not supported
 
 Cricut and KNK machines use their own closed formats and can't be driven by CutCraft. You can still design in CutCraft and export SVG or DXF for their software.
@@ -36,3 +44,4 @@ Cricut and KNK machines use their own closed formats and can't be driven by CutC
 | Bluetooth | For cutters with Bluetooth. |
 | Network | Network cutters and print servers, by address and port. |
 | File | Writes the cut job to a file (GPGL) instead of a machine. |
+| Serial (GRBL) | For GRBL machines: pick the port and speed in *Make ▸ Send ▸ GRBL connection*. Works on Windows, macOS and Linux; on Linux your user needs to be in the `dialout` group (or `uucp` on Arch) to open the port. |

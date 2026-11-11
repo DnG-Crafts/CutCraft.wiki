@@ -10,7 +10,7 @@ Print and Cut prints your design on a home printer, then the cutter finds the pr
    - Upload a picture as a **Print Then Cut image** (the upload wizard adds the cut line round it);
    - **Object ▸ Flatten** turns a selection into one printed picture with one cut line round its outer edge;
    - or add an outline with **Style ▸ Effects ▸ Contour / sticker outline**.
-4. **Export print PDF…** and print it at **100% scale** (not "fit to page").
+4. **Print it: File ▸ Print… (`Ctrl+P`)** sends the page straight to your printer at its true size. On Windows you get the usual print dialog (pick the printer, copies and its settings - CutCraft turns it to landscape for a landscape page); on macOS and Linux CutCraft lists your printers. The page is lined up with the paper's corner, so it isn't shifted by the printer's margins. Check the printer's own settings aren't set to scale or *fit to page*, and that its paper size matches the page. Or **File ▸ Export Print & Cut PDF…** and print that at **100% scale**.
 5. Load the printed sheet into the cutter and **Send** (or cut from the Make it screen). The cutter finds the marks first, then cuts.
 
 What's printed: every shape's fill and pictures, plus the marks. Shapes marked **Don't print** (*Style ▸ Fill & Line*) and cut-only lines are left out.

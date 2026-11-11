@@ -109,7 +109,7 @@ The run opens as a new, unsaved design in place of the one on screen (CutCraft a
 
 ### Protocol
 
-The **Language** the machine speaks: **GPGL** (Silhouette / Graphtec), **HP-GL** (Roland, GCC, USCutter and most vinyl cutters) or **DMPL** (Summa and others). It's set by the machine you pick in Page setup. GPGL has two dialects: **Community** (the default, well tested) and **Graphtec** (experimental - do a test cut first).
+The **Language** the machine speaks: **GPGL** (Silhouette / Graphtec), **HP-GL** (Roland, GCC, USCutter and most vinyl cutters) **DMPL** (Summa and others) or **G-code to GRBL** (hobby CNC cutters, pen plotters and lasers, over a serial port). It's set by the machine you pick in Page setup. GPGL has two dialects: **Community** (the default, well tested) and **Graphtec** (experimental - do a test cut first).
 
 ### Connection
 
@@ -122,9 +122,92 @@ The **Language** the machine speaks: **GPGL** (Silhouette / Graphtec), **HP-GL**
 
 **Query status & firmware** checks the connection and shows what the machine reports.
 
+### GRBL machines
+
+With the **G-code to GRBL** language the Connection section becomes **GRBL connection**:
+
+1. Plug the machine in by USB, pick its **Port** (⟳ looks again; or type a name like `COM5` or `/dev/ttyACM0`) and **Speed** (most GRBL boards use 115200), then **Connect**.
+2. The status shows what the machine is doing (Idle, Run, Hold, Alarm…) and where the tool is, measured from your origin.
+3. If it's in **Alarm**, **⌂ Home** it (needs limit switches) or **Unlock** it.
+4. **Jog** it with the arrows (0.1, 1, 10 or 50 mm a click; ■ stops a jog) to where the page's corner should be, then **Set origin here**. With a Z axis, touch the tip on the material and **Set Z0 here**.
+5. **Frame the job** moves round the job's outer box with the tool up (laser off) so you can check where it lands.
+6. **✂ Send**. The progress bar counts the lines the machine has accepted. **Cancel** holds the machine, then resets it, so it stops without losing its position.
+
+**⏸ Hold**, **▶ Resume** and **Reset** work at any time. **Go to origin** and **Tool up** do what they say. The **Console** shows the conversation and sends your own commands (`$$` lists the machine's settings). If the machine refuses a line, the job stops and the message says which line and why.
+
+**Machine settings** (kept between sessions):
+
+| | |
+|---|---|
+| **Tool** | **Z axis** (knife or pen on a Z axis: up and down heights, plunge speed), **Servo pen lift** (`M3 S…` up and down values and a wait for the servo) or **Laser** (`M4`, full-power S value - each group's **Force** is its power; turn on GRBL's laser mode, `$32=1`). |
+| **Feed** | From each group's **Speed** (Speed × 300 mm/min by default) or one fixed feed. |
+| **Origin** | Front-left with Y going away from you (most machines), or back-left like the page. |
+| **Go back to the origin when done** | |
+
+**Export G-code…** saves the job as an `.nc` file for another G-code sender.
+
+Keep a hand near the machine's stop, and never leave a laser running unattended.
+
+### Cricut Maker 3 (cutcutgo)
+
+With **Cricut Maker 3 (cutcutgo firmware)** chosen in Page setup, the section becomes **Cricut Maker 3 connection**. Each group's **Tool** picks what does the work:
+
+| Tool | Holder | Default height and speed (copy paper) |
+|---|---|---|
+| **Sketch pen** (or the Sketch action) | A | Z-4, 600 mm/min |
+| **AutoBlade / Ratchet / Deep-cut blade** (the fine-point blade) | B | Z-9, 450 mm/min |
+| **Rotary blade** (fabric) | B | Z-10, 300 mm/min |
+| **Knife blade** | B | Z-9.5, 300 mm/min |
+| **Scoring wheel (01 single / 02 double)** | B | Z-9.5, 300 mm/min |
+| **Perforation blade (11)**, **Wavy blade (31)**, **Fine debossing tip (21)**, **Engraving tip (41)** | B | Z-9, 300 mm/min (not yet tried on material) |
+
+Change these under **Machine settings**, or find them with **Find a tool height**: every tool sits a little differently each time it's fitted.
+
+**Holder B's drive-housing tools** (the ones with a gear on top: everything in the table except the pen and the fine-point blade) are recognised by the machine:
+
+- **Load tool** lifts both holders and moves the carriage to the middle so you can reach holder B. Fit or change the tool.
+- **Detect tool** homes, scans the tool (30-40 seconds) and shows what it found, for example "Holder B: knife blade". It also sets **In holder B**, which is the tool **Find a tool height** saves to. The fine-point blade has no marks, so it shows as "no drive-housing tool": that's expected.
+- Every job using one of these tools scans it again at the start. If it isn't the tool the group asks for, the job stops before anything is lowered. The two scoring wheels look the same to the machine, so either one passes for both.
+- The **knife blade**'s tip trails its turning point by 3 mm, so CutCraft runs each cut 3 mm further along and lifts at corners. The machine turns the knife to face each new cut as it goes down.
+
+A job with a pen and a holder B tool changes between them by itself. A job with two different holder B tools pauses between them, with the carriage parked, and asks you to swap. Every Maker 3 job ends parked in the middle at the mat's top edge, ready to eject or change a tool. Depth and speed are set per tool, not per group.
+
+1. Hold Power for 3 seconds and let the machine home itself. Its USB port only exists once it's on. Click ⟳ (the port is found automatically), then **Connect**. It can take up to a minute to answer.
+2. Fit the tool, then click **Home tools**: fitting pushes the holder.
+3. Push the mat against the rollers until the feed button flashes, then press it to load. CutCraft can't do this or see whether a mat is in, so it asks you before each job.
+4. **Find a tool height** walks you through lowering the tool until it touches, then saves it. Heights change every time a tool is re-seated.
+5. Pick the **12 x 12** or **12 x 24** mat in Page setup, and **Frame the job** (it uses the job's first tool). The page's top-left corner is the top-left of the mat's work area, which is 301 mm wide. Both tools use the same coordinates: the firmware allows for where each holder sits, so a pen drawing and a blade cut land on the same spot. If **Go to mat centre** doesn't land on the middle of the mat, jog there and click **Make this the mat centre** (or set **Shift plain cuts** in Machine settings).
+6. Use **Test cut** the first time. It makes a letter F at the page centre: if it isn't upright and readable, tick **Turn the design half a turn** in Machine settings.
+7. **✂ Send**. When it finishes, press the feed button to eject the mat.
+
+| | |
+|---|---|
+| **Pause / Resume** | Slows to a stop part-way along the line and carries on from there. The tool stays where it is. |
+| **Cancel / Reset** | Stops every motor at once and clears the queue. The position may be off afterwards, so CutCraft won't start another job until you **Home**. |
+| **Steering on / off** | With **Rotary** as the Active tool: turns blade steering on or off by hand. Turning it on takes about 25 seconds and needs a rotary blade fitted. Jobs do this for you. |
+| **Alarms** | After a stall the machine stops answering until you click **Reset**. Then **Home**. |
+
+In a real emergency use the mains switch: these are commands over USB, and the Power button only works when the machine is idle.
+
+The machine has no limits of its own, so CutCraft keeps every move on the mat's work area (X 0 to 301, and the mat's length). The pen (holder A) is on the left of the carriage and the blade (holder B) on the right, about 39 mm apart. The pen reaches the mat's left edge at about X301; the blade only gets there with the carriage further left, at X340 in the pen's numbers (where the pen hangs off the mat). With the blade selected the machine takes the 39 mm off for you, so either tool's numbers run from 0 to 301 across the mat and a pen drawing and a blade cut land on the same spot. Jogging can take the carriage anywhere from X0 to X340, and a tool is only lowered while its own tip is over the mat. and the mat can back out as far as the eject position (`Y-50`). This needs cutcutgo bringup v78 or later.
+
+#### Print & Cut on the Maker 3
+
+The Maker 3 finds the printed sheet with a light sensor on the carriage, by looking for a black box printed round the artwork.
+
+1. In **Page ▸ Registration marks**, turn on the marks. For this machine they're a 3 mm black box. Keep your artwork inside the dashed safe area, and nothing else dark within 15 mm outside the box.
+2. Print at **100% / actual size** on white matt paper.
+3. Put the sheet in the mat's **top-left corner** and load the mat.
+4. **✂ Send**. The machine scans each side of the box twice in each direction (16 scans, about 3 minutes), works out exactly where the sheet is and how it's turned, then cuts. **Find the printed sheet** does just the scanning, to check.
+5. It won't cut if a side isn't found, if the box's corners don't line up within 0.5 mm, or if the print isn't within 3% of its true size.
+
+If the cuts always land off the print the same way, set **Print & Cut correction** in Machine settings.
+
+The console only sends `$$`, `$G`, `$#`, `$I`, `$H`, `$HZ`, `$HX` and `$X`, so that every move goes through those checks.
+
 ### Sending
 
 - **✂ Send** cuts the page.
 - **Test cut** cuts a small square with a triangle in it at the origin. Always try new settings on scrap first.
 - **Cancel** stops a send.
-- **Export GPGL…** / **Export PLT…** save the cut job as a file.
+- **Export GPGL…** / **Export PLT…** save the cut job as a file (and **Export G-code…** for a GRBL machine).

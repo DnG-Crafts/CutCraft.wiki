@@ -18,7 +18,12 @@ Select a picture to use these.
 
 ### Adjust
 
-**Brightness**, **Contrast**, **Gamma**, **Sharpen**, **Remove background**, an **Effect** (None, Sketch, Line art or Edges), **Auto levels** and **Invert**. These feed *Photo → lines* and *Shadow box* below without changing the picture; **Bake into image (grayscale)** rewrites the picture with them (useful before tracing). **Reset** clears them.
+**Brightness**, **Contrast**, **Gamma**, **Sharpen**, **Remove background**, an **Effect** (None, Sketch, Line art or Edges), **Auto levels** and **Invert**.
+
+- As you move them, the selected picture on the canvas (and the preview in the panel) shows the result, in colour. The Sketch, Line art and Edges effects are black and white.
+- **Remove background** makes the plain backdrop round the picture's edges see-through - a white or single-colour background, say. Turn it up until the backdrop goes; the preview shows a checkerboard where it's see-through.
+- **Apply to picture** writes them into the picture (`Ctrl+Z` undoes it, and the Image tool's **Restore** brush can paint the original back). Until then the picture itself is unchanged.
+- *Photo → lines* and *Shadow box* below use them too. **Reset** clears them.
 
 ### Photo → lines (for pens)
 

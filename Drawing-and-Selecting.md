@@ -71,4 +71,17 @@ The tools are on the left of the window. Hover one to see its name and shortcut 
 
 ## The right-click menu
 
-Right-click on the canvas for the common commands: cut, copy, duplicate, delete, group, **Fit into box**, the combine commands (weld, subtract, intersect, exclude, unite, divide), ungroup, arrange, flip and rotate 90°, **Trace to cut lines**, image tools, **Edit text**, **Flatten** / **Unflatten**, **Ungroup to letters**, **Convert to path**, **Distort / live effects**, **Fill sheet with copies**, and page commands (**Add page**, **Page setup**) on an empty spot.
+Right-click on the canvas and the menu changes to suit what's selected. Its first line says what that is (Shape, Open line, Text, Picture, Print & Cut picture, Flattened picture, Group, or "3 objects"). Every menu has cut, copy, duplicate, delete, **Arrange**, **Transform** (flip, rotate 90° either way, 180°) and **Fill sheet with copies**. Then:
+
+| Selected | Extra commands |
+|---|---|
+| A cut shape | **Edit points**, **Offset / outline**, **Release compound path** (when it has several pieces), **Effects** (distort, warp, path tools, stipple). **Flatten** only appears when the shape has a fill that prints. |
+| Text | **Edit text**, **Ungroup to letters**, **Ungroup to lines**, **Convert to path** |
+| A picture | **Image tools**, **Trace to cut lines**, **Erase part of the picture**, **Flatten** |
+| A Print & Cut picture | **Ungroup to edit the picture**, **Flatten** |
+| A flattened picture | **Unflatten** |
+| A group | **Ungroup**, **Convert to path**, **Effects** |
+| Several objects | **Group**, **Combine** (weld, subtract, subtract all, intersect, exclude, unite, divide) and **Make compound path** when there are no pictures among them, **Align** (and distribute with three or more), **Fit into box** |
+| A picture and a shape | **Keep picture inside shape**, **Cut shape out of picture** |
+
+On an empty spot it offers **Paste**, **Paste in place**, **Select all**, **Add page** and **Page setup**.
