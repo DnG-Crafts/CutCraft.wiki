@@ -170,7 +170,7 @@ Change these under **Machine settings**, or find them with **Find a tool height*
 - Every job using one of these tools scans it again at the start. If it isn't the tool the group asks for, the job stops before anything is lowered. The single (01) and double (02) scoring wheels look the same to the machine, so CutCraft treats them as one tool, **Scoring wheel (01 / 02)**.
 - The **knife blade**'s tip trails its turning point by 3 mm, so CutCraft runs each cut 3 mm further along and lifts at corners. The machine turns the knife to face each new cut as it goes down.
 
-A job with a pen and a holder B tool changes between them by itself. A job with two different holder B tools pauses between them, with the carriage parked, and asks you to swap. Every Maker 3 job ends parked in the middle at the mat's top edge, ready to eject or change a tool. Depth and speed are set per tool, not per group.
+A job with a pen and a holder B tool changes between them by itself. A job with two different holder B tools pauses between them, with the carriage parked, and asks you to swap. Every Maker 3 job ends parked in the middle at the mat's top edge, ready to eject or change a tool, with the holder it last used still selected. CutCraft remembers the active holder and what's in holder B between sessions, and selects that holder again when it connects. Depth and speed are set per tool, not per group.
 
 1. Hold Power for 3 seconds and let the machine home itself. Its USB port only exists once it's on. Click ⟳ (the port is found automatically), then **Connect**. It can take up to a minute to answer.
 2. Fit the tool, then click **Home tools**: fitting pushes the holder.
@@ -196,12 +196,18 @@ The machine has no limits of its own, so CutCraft keeps every move on the mat's 
 The Maker 3 finds the printed sheet with a light sensor on the carriage, by looking for a black box printed round the artwork.
 
 1. In **Page ▸ Registration marks**, turn on the marks. For this machine they're a 3 mm black box. Keep your artwork inside the dashed safe area, and nothing else dark within 15 mm outside the box.
-2. Print at **100% / actual size** on white matt paper.
+2. Print at **100% / actual size** on white matt paper: **🖨 Print…** in the Registration marks panel sends it straight to a printer at exact size.
 3. Put the sheet in the mat's **top-left corner** and load the mat.
-4. **✂ Send**. The machine scans each side of the box twice in each direction (16 scans, about 3 minutes), works out exactly where the sheet is and how it's turned, then cuts. **Find the printed sheet** does just the scanning, to check.
+4. **✂ Send**. The machine scans the box, works out where the sheet is, then cuts. **Find the printed sheet** does just the scanning, to check. In the Registration marks panel, choose how much to scan:
+
+   | Scan | Scans | Time | Finds |
+   |---|---|---|---|
+   | **One corner** | 4 | under a minute | where the sheet is (assumes it's straight and printed at 100%) |
+   | **Three corners** | 12 | about 2 minutes | also how it's turned, and its printed size across and down |
+   | **The whole box** | 16 | about 3 minutes | also any skew, and checks the scans agree (the most accurate) |
 5. It won't cut if a side isn't found, if the box's corners don't line up within 0.5 mm, or if the print isn't within 3% of its true size.
 
-If the cuts always land off the print the same way, set **Print & Cut correction** in Machine settings.
+CutCraft already moves Print & Cut cuts 0.35 mm left and 0.45 mm down, measured on a real machine, so they land on the print. If yours still land off the same way every time, fine-tune with **Move Print & Cut cuts** in Machine settings (0 / 0 is the built-in offset): if they cut too high, move them down by that much; if they're too far left, move them right.
 
 The console only sends `$$`, `$G`, `$#`, `$I`, `$H`, `$HZ`, `$HX` and `$X`, so that every move goes through those checks.
 
