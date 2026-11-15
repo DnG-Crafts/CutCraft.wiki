@@ -34,7 +34,7 @@
 2. **Draw something.** Pick the Rectangle tool (`R`) and drag on the page, or type with the Text tool (`T`). New shapes get a red cut line.
 3. **Check the cut style.** With the shape selected, open **Style ▸ Fill & Line**; under *Cut style* choose **Cut**.
 4. **Click Make it.** The Make it screen shows your design on its mat(s). Pick the material, the action (Cut, Sketch, Score…) and the tool.
-5. **Connect the machine** in **Make ▸ Send ▸ Connection** (USB, Bluetooth or network) and click **Scan**.
+5. **Pick and connect the machine** in the **Machine** tab (USB, Bluetooth or network) and click **Scan**.
 6. **Test cut first**, then **Cut this mat**.
 
 ## The Home screen

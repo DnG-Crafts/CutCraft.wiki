@@ -1,6 +1,6 @@
 # Supported machines
 
-Pick your machine in **Design ▸ Page ▸ Machine**. The machine decides the command language CutCraft sends, the maximum cutting width and the number of tool carriages.
+Pick your machine in the **Machine** tab (on the rail at the right; Page setup shows which one is chosen, with a link there). The machine decides the command language CutCraft sends, the maximum cutting width and the number of tool carriages.
 
 > **Always do a test cut.** Many of these machines haven't been tested with CutCraft. Their command languages are public standards, but settings and quirks vary - try **Test cut** on scrap before cutting good material.
 
@@ -26,11 +26,21 @@ Summa S Class and SummaCut D60, AmCoZa, Tenneth and Tenneth Craft.
 
 ## GRBL machines (G-code)
 
-Hobby CNC drag knives, pen plotters and diode lasers with a GRBL controller (GRBL 1.1, grblHAL, FluidNC). Pick **GRBL machine (CNC / plotter / laser)** in Page setup and set the media size to your bed. They connect over a USB serial port - see [GRBL machines](Cutting-and-Make-It#grbl-machines).
+Hobby CNC drag knives, pen plotters and diode lasers with a GRBL controller (GRBL 1.1, grblHAL, FluidNC). Pick **GRBL machine (CNC / plotter / laser)** in the Machine tab and set the media size to your bed. They connect over a USB serial port - see [GRBL machines](Cutting-and-Make-It#grbl-machines).
 
 ## Cricut Maker 3 (cutcutgo firmware)
 
-A Maker 3 running a port of the cutcutgo firmware, which speaks a version of GRBL. Pick **Cricut Maker 3 (cutcutgo firmware)** in Page setup. See [the Maker 3 steps](Cutting-and-Make-It#cricut-maker-3-cutcutgo). A Maker 3 on Cricut's own firmware won't work.
+A Maker 3 running a port of the cutcutgo firmware, which speaks a version of GRBL. Pick **Cricut Maker 3 (cutcutgo firmware)** in the Machine tab. See [the Maker 3 steps](Cutting-and-Make-It#cricut-maker-3-cutcutgo). A Maker 3 on Cricut's own firmware won't work.
+
+## Cricut Explore 3 (cutcutgo firmware)
+
+An Explore 3 running the same cutcutgo firmware. Pick **Cricut Explore 3 (cutcutgo firmware)** in the Machine tab. It works like the Maker 3 (see [the Maker 3 steps](Cutting-and-Make-It#cricut-maker-3-cutcutgo)), with these differences:
+
+- It has two clamps, the pen (A) and the fine-point blade (B), and no drive housing: no rotary, knife, scoring or other drive-housing tools, and no Detect tool.
+- It doesn't home itself when it's switched on, so CutCraft homes it as soon as it connects, and at the start of every job.
+- The clamps only go down to Z-8.5. The starting heights are the measured ones (pen Z-4.5, fine-point blade Z-8 on copy paper); check yours with **Find a tool height**, since they change whenever a tool is re-seated.
+- X runs to 335 with the pen and to 297.4 with the blade (the firmware lines the blade up with the pen, so a drawing and a cut at the same place line up).
+- Print & Cut works the same way as on the Maker 3. The Explore's sensor sits in a different place, which CutCraft allows for, and each side is scanned both ways and averaged, which cancels its 0.8 mm lag.
 
 ## Not supported
 
@@ -40,8 +50,8 @@ Cricut and KNK machines use their own closed formats and can't be driven by CutC
 
 | Connection | Notes |
 |---|---|
-| USB | Works on Windows, macOS and Linux. Click **⟳ Scan** in *Make ▸ Send ▸ Connection*. On Windows the cutter may need the WinUSB driver - see [Troubleshooting](Troubleshooting). |
+| USB | Works on Windows, macOS and Linux. Click **⟳ Scan** in the *Machine* tab. On Windows the cutter may need the WinUSB driver - see [Troubleshooting](Troubleshooting). |
 | Bluetooth | For cutters with Bluetooth. |
 | Network | Network cutters and print servers, by address and port. |
 | File | Writes the cut job to a file (GPGL) instead of a machine. |
-| Serial (GRBL) | For GRBL machines: pick the port and speed in *Make ▸ Send ▸ GRBL connection*. Works on Windows, macOS and Linux; on Linux your user needs to be in the `dialout` group (or `uucp` on Arch) to open the port. |
+| Serial (GRBL) | For GRBL machines: pick the port and speed in the *Machine* tab. Works on Windows, macOS and Linux; on Linux your user needs to be in the `dialout` group (or `uucp` on Arch) to open the port. |

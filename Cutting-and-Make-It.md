@@ -5,7 +5,7 @@ There are two ways to cut:
 - The **Make it** screen (the blue button top right) - your design laid out on mats, one material per mat, cut mat by mat. This is the easy way and the one most people use.
 - The **Send** panel (**Make ▸ Send**, `Ctrl+Enter`) - the whole page in one go, with every machine setting to hand.
 
-Both use the connection set up in the Send panel.
+Both use the machine and connection set up in the **Machine** tab (the rail on the right).
 
 ## The Make it screen
 
@@ -76,6 +76,18 @@ The queue cuts several designs in one run - an order of coasters, tags and a sig
 
 The run opens as a new, unsaved design in place of the one on screen (CutCraft asks first if that one has unsaved changes), so your design files stay as they are. Save the run if you want to cut the same batch again. The queue itself lasts until you close CutCraft.
 
+## The Machine tab
+
+Everything about the machine is in one place, the **Machine** tab on the rail at the right:
+
+- **Which machine** you're cutting with (Page setup and the Send panel show it, with a link here).
+- The **Language** it speaks (for machines where there's a choice).
+- **How it's connected**: USB, Bluetooth, network or file, or the serial connection for GRBL machines and the Cricuts, with their jog, tool and height controls and **Machine settings**.
+
+For the Cricuts and GRBL machines, tick **Connect automatically** and CutCraft connects with the last settings by itself: 2 s after it opens, and whenever the machine is switched on later. It stops after you click **Disconnect**, until you connect again, and only the first CutCraft window does it. When it's not connected, you can also click the red **● not connected** in Page setup or Send to connect.
+
+Then go to **Make ▸ Send** to choose what each group does and send the job.
+
 ## The Send panel (Make ▸ Send)
 
 ### Groups
@@ -109,7 +121,7 @@ The run opens as a new, unsaved design in place of the one on screen (CutCraft a
 
 ### Protocol
 
-The **Language** the machine speaks: **GPGL** (Silhouette / Graphtec), **HP-GL** (Roland, GCC, USCutter and most vinyl cutters) **DMPL** (Summa and others) or **G-code to GRBL** (hobby CNC cutters, pen plotters and lasers, over a serial port). It's set by the machine you pick in Page setup. GPGL has two dialects: **Community** (the default, well tested) and **Graphtec** (experimental - do a test cut first).
+The **Language** the machine speaks: **GPGL** (Silhouette / Graphtec), **HP-GL** (Roland, GCC, USCutter and most vinyl cutters) **DMPL** (Summa and others) or **G-code to GRBL** (hobby CNC cutters, pen plotters and lasers, over a serial port). It's set by the machine you pick in the Machine tab. GPGL has two dialects: **Community** (the default, well tested) and **Graphtec** (experimental - do a test cut first).
 
 ### Connection
 
@@ -150,7 +162,7 @@ Keep a hand near the machine's stop, and never leave a laser running unattended.
 
 ### Cricut Maker 3 (cutcutgo)
 
-With **Cricut Maker 3 (cutcutgo firmware)** chosen in Page setup, the section becomes **Cricut Maker 3 connection**. Each group's **Tool** picks what does the work:
+With **Cricut Maker 3 (cutcutgo firmware)** chosen in the Machine tab, its section becomes **Cricut Maker 3 connection**. Each group's **Tool** picks what does the work:
 
 | Tool | Holder | Default height and speed (copy paper) |
 |---|---|---|

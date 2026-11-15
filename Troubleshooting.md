@@ -4,7 +4,7 @@
 
 - Check the cable, that the machine is switched on, and that media is loaded.
 - Close the machine maker's own software (Silhouette Studio, CanvasWorkspace…) - only one program can use the machine at a time.
-- In **Make ▸ Send ▸ Connection**, choose **USB** and click **⟳ Scan** again.
+- In the **Machine** tab, choose **USB** and click **⟳ Scan** again.
 - **Query status & firmware** shows whether CutCraft can talk to the machine and what it reports.
 - On Windows, CutCraft reaches cutters through their USB printer driver or through the WinUSB driver. If a machine shows up in Device Manager but not in CutCraft, it may need the WinUSB driver.
 - For network cutters, check the **Address** (for example `192.168.1.50:9100`) and that the computer and cutter are on the same network.

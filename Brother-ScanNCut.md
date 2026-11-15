@@ -4,7 +4,7 @@ Brother ScanNCut machines (CM and SDX models) don't take cut commands like other
 
 ## Setting up
 
-In **Design ▸ Page**, pick your ScanNCut model as the **Machine** (or *Brother ScanNCut (any model)*). The Send panel and Make it screen then change to suit it: force, speed and blade settings are hidden, because the ScanNCut sets those itself.
+In the **Machine** tab, pick your ScanNCut model (or *Brother ScanNCut (any model)*). The Send panel and Make it screen then change to suit it: force, speed and blade settings are hidden, because the ScanNCut sets those itself.
 
 ## Sending over USB
 

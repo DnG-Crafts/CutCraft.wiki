@@ -26,6 +26,7 @@ The line colour matters for cutting: with **Mats by line colour** each colour ge
 | **Cut** | Every line of the shape is cut. |
 | **Cut edge** | Only the outside edge is cut (inner lines are left alone). |
 | **Perforate** | A dotted cut: **Cut** length on, **Gap** length off - for tear-off lines. |
+| **Draw** | Drawn with the pen instead of cut. Drawing happens first, then the cuts, in the same job, so one design can mix drawn and cut lines (on a Cricut the pen in holder A draws and the blade in holder B cuts). |
 
 ## Contour
 
