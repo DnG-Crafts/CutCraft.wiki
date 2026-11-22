@@ -37,10 +37,20 @@ A Maker 3 running a port of the cutcutgo firmware, which speaks a version of GRB
 An Explore 3 running the same cutcutgo firmware. Pick **Cricut Explore 3 (cutcutgo firmware)** in the Machine tab. It works like the Maker 3 (see [the Maker 3 steps](Cutting-and-Make-It#cricut-maker-3-cutcutgo)), with these differences:
 
 - It has two clamps, the pen (A) and the fine-point blade (B), and no drive housing: no rotary, knife, scoring or other drive-housing tools, and no Detect tool.
-- It doesn't home itself when it's switched on, so CutCraft homes it as soon as it connects, and at the start of every job.
+- It homes itself when it's switched on (firmware Explore v45 and later), and CutCraft homes it again at the start of every job, because its clamps can lose steps without an alarm.
 - The clamps only go down to Z-8.5. The starting heights are the measured ones (pen Z-4.5, fine-point blade Z-8 on copy paper); check yours with **Find a tool height**, since they change whenever a tool is re-seated.
 - X runs to 335 with the pen and to 297.4 with the blade (the firmware lines the blade up with the pen, so a drawing and a cut at the same place line up).
 - Print & Cut works the same way as on the Maker 3. The Explore's sensor sits in a different place, which CutCraft allows for, and each side is scanned both ways and averaged, which cancels its 0.8 mm lag.
+
+## Cricut Maker (cutcutgo firmware)
+
+The original Cricut Maker running the servo build of the same firmware. Pick **Cricut Maker (cutcutgo firmware)** in the Machine tab. It works like the Maker 3 (see [the Maker 3 steps](Cutting-and-Make-It#cricut-maker-3-cutcutgo)): the pen in holder A, the fine-point blade or a drive-housing tool in holder B, **Load tool** and **Detect tool**, and Print & Cut. The differences:
+
+- The pen sits lower: it touches at about Z-8 and draws at Z-9, which is CutCraft's starting height for it. Check yours with **Find a tool height**.
+- The blade reaches X 300.5 (the pen 340), because holder B is 39.5 mm from the pen.
+- It has no mat sensor: the feed button always feeds the same 45 mm, so push the mat against the rollers before pressing it.
+- Its light sensor sits in a different place and its sheet can land a few mm further from where it should, so CutCraft looks 20 mm either side of each line of the printed box. Use 3 to 5 mm thick box lines.
+- The Maker, Maker 3 and Explore 3 look the same over USB. CutCraft asks the machine for its settings when it connects, and warns you (with a button to switch) if the machine chosen doesn't match the one connected. It can tell the original Maker apart, but not a Maker 3 from an Explore 3.
 
 ## Not supported
 
