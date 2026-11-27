@@ -73,3 +73,8 @@ CutCraft remembers its window's position and size, and where you last moved each
 ## The sample design
 
 **Help ▸ Load sample design** opens a small design with a few shapes and some text - handy for trying things out. **Help ▸ Keyboard shortcuts** lists the shortcuts; there's also a [shortcuts page](Keyboard-Shortcuts).
+
+## Language
+
+CutCraft's interface comes in 41 languages: English, Español, Français, Deutsch, Português, Italiano, 日本語, 한국어, 简体中文, Русский, Nederlands, Polski, Türkçe, Svenska, Українська, Tiếng Việt, ไทย, Bahasa Indonesia, Čeština, Ελληνικά, Magyar, Română, Dansk, Norsk bokmål, Suomi, 繁體中文, Slovenčina, Filipino, Bahasa Melayu, Български, Hrvatski, Српски, Català, Lietuvių, Latviešu, Eesti, Slovenščina, ქართული, Հայերեն, Монгол and Kiswahili. Choose one from the **🌐 Language** menu at the top of the window, or in **Preferences**. It changes at once and is remembered. Messages with numbers or names in them (such as status and error messages) are still in English.
+
