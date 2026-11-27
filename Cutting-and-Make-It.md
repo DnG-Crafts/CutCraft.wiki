@@ -86,6 +86,8 @@ Everything about the machine is in one place, the **Machine** tab on the rail at
 
 For the Cricuts and GRBL machines, tick **Connect automatically** and CutCraft connects with the last settings by itself: 2 s after it opens, and whenever the machine is switched on later. It stops after you click **Disconnect**, until you connect again, and only the first CutCraft window does it. When it's not connected, you can also click the red **● not connected** in Page setup or Send to connect.
 
+**Over Wi-Fi:** a machine with only a USB cable can be reached over Wi-Fi through the CutCraft Wi-Fi gateway, an ESP32-S3 board the machine is plugged into (the firmware and set-up steps are in the `esp32/CutCraftGateway` folder). For GRBL machines and the Cricuts, choose **Wi-Fi gateway** instead of **USB** and enter its address (`cutgw.local`). For Silhouette, Graphtec and other USB cutters, choose **Network** and enter the same address.
+
 Then go to **Make ▸ Send** to choose what each group does and send the job.
 
 ## The Send panel (Make ▸ Send)

@@ -52,6 +52,16 @@ The original Cricut Maker running the servo build of the same firmware. Pick **C
 - Its light sensor sits in a different place and its sheet can land a few mm further from where it should, so CutCraft looks 20 mm either side of each line of the printed box. Use 3 to 5 mm thick box lines.
 - The Maker, Maker 3 and Explore 3 look the same over USB. CutCraft asks the machine for its settings when it connects, and warns you (with a button to switch) if the machine chosen doesn't match the one connected. It can tell the original Maker apart, but not a Maker 3 from an Explore 3.
 
+## Cricuts over Bluetooth
+
+The Maker 3, Explore 3 and original Maker on cutcutgo also connect over Bluetooth, with everything working as over USB, Print & Cut included:
+
+1. Pair the machine once in Windows' Bluetooth settings (no PIN). It shows as **Maker3-xxxx**, **Explore3-xxxx** or **Maker-xxxx**.
+2. In the Machine tab, choose **Bluetooth** (instead of USB or Wi-Fi gateway) and pick the machine by its name, e.g. **Explore3-ED2F (COM15)**. Only paired machines are listed: Windows' own "incoming" Bluetooth ports, which never reach a machine, are left out.
+3. Connect. It takes a second or two longer than USB. **Connect automatically** keeps trying every 15 s while the machine is off.
+
+Use one connection at a time: the machine answers whichever link sent the last command, so don't use USB and Bluetooth together. Firmware updates still go over USB.
+
 ## Not supported
 
 Cricut and KNK machines use their own closed formats and can't be driven by CutCraft. You can still design in CutCraft and export SVG or DXF for their software.
