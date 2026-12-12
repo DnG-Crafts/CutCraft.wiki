@@ -50,15 +50,27 @@ The original Cricut Maker running the servo build of the same firmware. Pick **C
 - The blade reaches X 300.5 (the pen 340), because holder B is 39.5 mm from the pen.
 - It has no mat sensor: the feed button always feeds the same 45 mm, so push the mat against the rollers before pressing it.
 - Its light sensor sits in a different place and its sheet can land a few mm further from where it should, so CutCraft looks 20 mm either side of each line of the printed box. Use 3 to 5 mm thick box lines.
-- The Maker, Maker 3 and Explore 3 look the same over USB. CutCraft asks the machine for its settings when it connects, and warns you (with a button to switch) if the machine chosen doesn't match the one connected. It can tell the original Maker apart, but not a Maker 3 from an Explore 3.
+- The Maker, Maker 3 and Explore 3 look the same over USB. CutCraft asks the machine for its settings when it connects, and warns you (with a button to switch) if the machine chosen doesn't match the one connected. The Explore Air 2 is told apart the same way.
+
+## Cricut Explore Air 2 (cutcutgo firmware)
+
+An Explore Air 2 running the same cutcutgo firmware (it needs the project's own firmware in its second chip too). Pick **Cricut Explore Air 2 (cutcutgo firmware)** in the Machine tab. It works like the Explore 3, with the pen in clamp A and the fine-point blade in clamp B, and these differences:
+
+- Bluetooth needs a cutcutgo build from 12 December 2026 (20:52) or later, and Windows asks for a PIN when you pair it: see below.
+- Hold Power for 1 s to switch it on, and let it home.
+- It has no mat sensor and the feed button doesn't flash: push the mat against the rollers and press it. Press again to eject, then load again before the next job.
+- The starting heights are the measured ones: pen Z-4, fine-point blade Z-5 on copy paper. Check yours with **Find a tool height**.
+- The pen covers the whole mat, but the blade can't reach the 6 mm nearest the mat's left edge. CutCraft says so before the job starts.
+- The pen can run at up to 3000 mm/min.
+- Print & Cut works with the printed box, placed at least 15 mm from the page's left edge. CutCraft homes the machine before the scan and not again before the cut. Don't home it, eject the mat or switch it off in between.
 
 ## Cricuts over Bluetooth
 
-The Maker 3, Explore 3 and original Maker on cutcutgo also connect over Bluetooth, with everything working as over USB, Print & Cut included:
+The Cricuts on cutcutgo also connect over Bluetooth, with everything working as over USB, Print & Cut included (Print & Cut over Bluetooth hasn't been tried on the Explore Air 2 yet):
 
-1. Pair the machine once in Windows' Bluetooth settings (no PIN). It shows as **Maker3-xxxx**, **Explore3-xxxx** or **Maker-xxxx**.
+1. Pair the machine once in Windows' Bluetooth settings, with the machine switched on. It shows as **Maker3-xxxx**, **Explore3-xxxx**, **Maker-xxxx** or **CricutAIR2-xxxx**. Only the Explore Air 2 asks for a PIN: Cricut's is **0000**. If Windows 11 doesn't find it, set **Bluetooth devices discovery** to **Advanced** in those settings.
 2. In the Machine tab, choose **Bluetooth** (instead of USB or Wi-Fi gateway) and pick the machine by its name, e.g. **Explore3-ED2F (COM15)**. Only paired machines are listed: Windows' own "incoming" Bluetooth ports, which never reach a machine, are left out.
-3. Connect. It takes a second or two longer than USB. **Connect automatically** keeps trying every 15 s while the machine is off.
+3. Connect. It takes a second or two longer than USB, or about five seconds on the Explore Air 2. **Connect automatically** keeps trying every 15 s while the machine is off.
 
 Use one connection at a time: the machine answers whichever link sent the last command, so don't use USB and Bluetooth together. Firmware updates still go over USB.
 
